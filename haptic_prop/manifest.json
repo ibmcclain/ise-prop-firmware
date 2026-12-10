@@ -1,6 +1,6 @@
 {
   "name": "ISE haptic prop",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "new_install_prompt_erase": false,
   "builds": [
     {
@@ -19,7 +19,7 @@
           "offset": 57344
         },
         {
-          "path": "firmware-2.0.0.bin",
+          "path": "firmware-2.0.1.bin",
           "offset": 65536
         }
       ]
