@@ -1,6 +1,6 @@
 {
-  "build": 3,
-  "version": "1.0.3",
-  "bin": "firmware-1.0.3.bin",
-  "sha256": "2394154a88bfe441c730f11071caafa96b7536f2ef89def1a3131e4a42c8029f"
+  "build": 5,
+  "version": "1.0.5",
+  "bin": "firmware-1.0.5.bin",
+  "sha256": "ae745be574ef38478c59334bf97756d9e7a90105dcab5ee33c1e8c54abedbc58"
 }

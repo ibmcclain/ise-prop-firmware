@@ -1,6 +1,6 @@
 {
   "name": "ISE prop motor test",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "new_install_prompt_erase": false,
   "builds": [
     {
@@ -19,7 +19,7 @@
           "offset": 57344
         },
         {
-          "path": "firmware-1.0.3.bin",
+          "path": "firmware-1.0.5.bin",
           "offset": 65536
         }
       ]
