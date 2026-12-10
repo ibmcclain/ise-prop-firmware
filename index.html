@@ -20,7 +20,7 @@
 <body>
 <main>
   <h1>ISE prop firmware</h1>
-  <p>Use this page only if the prop can't update itself over Wi-Fi.</p>
+  <p>Use this page only if the prop can't update itself over Wi-Fi. It installs the ISE haptic prop firmware on an M5Stack Core.</p>
   <div class="card">
     <ol>
       <li>Open this page in <b>Chrome or Edge</b> on a laptop.</li>
@@ -28,7 +28,7 @@
       <li>Click <b>Install</b>, pick the port that appears (often "USB Serial" or "CH9102"), and confirm.</li>
       <li>Wait about a minute until it says the install is done. The prop restarts by itself.</li>
     </ol>
-    <esp-web-install-button manifest="motor_test/manifest.json">
+    <esp-web-install-button manifest="haptic_prop/manifest.json">
       <button slot="activate">Install</button>
       <span slot="unsupported">This browser can't do it. Please use Chrome or Edge on a laptop.</span>
       <span slot="not-allowed">This page must be opened over https.</span>
@@ -37,7 +37,7 @@
   <small id="ver"></small>
 </main>
 <script>
-fetch('motor_test/version.json').then(r => r.json())
+fetch('haptic_prop/version.json').then(r => r.json())
   .then(v => document.getElementById('ver').textContent = 'Latest firmware: v' + v.version + ' (build ' + v.build + ')')
   .catch(() => {});
 </script>
