@@ -1,6 +1,6 @@
 {
-  "build": 7,
-  "version": "2.0.1",
-  "bin": "https://ibmcclain.github.io/ise-prop-firmware/haptic_prop/firmware-2.0.1.bin",
-  "sha256": "fb1f9a23f501d81f5d291457112b17607703a76dfdb2e01573648e6946fd745a"
+  "build": 8,
+  "version": "2.1.0",
+  "bin": "https://ibmcclain.github.io/ise-prop-firmware/haptic_prop/firmware-2.1.0.bin",
+  "sha256": "7767e2d38e423cfb8ff8a8364a5fe93fab4cd0d568c1861aebdd8fdd7a86b781"
 }
