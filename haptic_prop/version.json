@@ -1,6 +1,6 @@
 {
-  "build": 8,
-  "version": "2.1.0",
-  "bin": "firmware-2.1.0.bin",
-  "sha256": "7767e2d38e423cfb8ff8a8364a5fe93fab4cd0d568c1861aebdd8fdd7a86b781"
+  "build": 9,
+  "version": "2.1.1",
+  "bin": "firmware-2.1.1.bin",
+  "sha256": "f656f98dc9ee225e46ef99488e98fd0e4940ae1e11575f70cc10bc0c8e12d767"
 }
